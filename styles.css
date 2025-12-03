@@ -1,0 +1,117 @@
+*{
+    font-family: Hanken Grotesk, sans-serif;
+}
+.hero{
+    height: 100vh;              /* full screen height */
+    justify-content: center;    /* center horizontally */
+    align-items: center;
+    margin-top: 10rem;
+}
+.master {
+    background-color: white;
+    width: 40rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    height: 30rem;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    grid-template-rows:  30rem;
+    grid-template-columns: 20rem 20rem;
+}
+.left{
+    width: 20rem;
+    height: 30rem;
+    background: linear-gradient(to bottom right, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    border-radius: 1.5rem;
+
+}
+.left-content{
+    width: 80%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: 1.5rem;
+}
+.circle {
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+    background: linear-gradient(to bottom, hsl(241, 83%, 47%), hsl(241, 67%, 60%));
+}
+
+.leftW{
+    display: flex;
+    flex-direction: column;
+  
+}
+.right-content{
+    width: 90%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: 1.5rem;
+}
+.summary{
+  margin-right: 8rem;
+ 
+}
+.box{
+    width: 13rem;
+    height: 3rem;
+    background-color: hsl(227, 100%, 98%);
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding: 0 1rem;
+}
+.button{
+    width: 15rem;
+    height: 3rem;
+    background-color: hsl(224, 30%, 27%);
+    border-radius: 2rem;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    margin-top: 1rem;
+    font-size: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+.button:hover{
+    background-color: hsl(224, 88%, 45%);
+}
+@media (max-width: 375px) {
+    body{
+        margin: 0;
+        padding: 0;
+    }
+    .master {
+    background-color: white;
+    width: 100dvw;
+    overflow: hidden;
+    height: 100dvh;
+    display: block;
+    margin-top: -10rem;
+}
+.left{
+    width: 100dvw;
+    height: 50dvh;
+    background: linear-gradient(to bottom right, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+
+
+}
+.left{
+    width: 100dvw;
+    height: 50dvh;
+
+}
+}
